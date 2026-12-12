@@ -45,7 +45,7 @@
     nav.setAttribute('aria-label', chinese ? '站点导航' : 'Main navigation');
     document.querySelector('.languages').setAttribute('aria-label', chinese ? '语言' : 'Language');
     document.querySelector('.filters').setAttribute('aria-label', chinese ? '论文分类' : 'Research topics');
-    document.title = chinese ? '饶欣瑶 | 南京大学 · 世界模型与自动驾驶' : 'Xinyao Rao | World Models & Autonomous Driving';
+    document.title = chinese ? '饶欣瑶 | 南京大学 · 世界模型与智能系统' : 'Xinyao Rao | World Models & AI Systems';
     try { localStorage.setItem('xinyao-language', root.lang); } catch (_) { /* Storage is optional. */ }
     announce();
   }
